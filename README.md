@@ -17,6 +17,12 @@ open page.
 
 ## About this repository
 
-This repository holds only the two published pages. The app's source is kept
-separately and is not public, so the privacy policy makes no claim that the code
-can be read; every statement in it describes observable behaviour instead.
+This repository holds only the two published pages, so that they stay reachable
+independently of the app's own repository.
+
+The app's source is at
+[philtrimble/family-dispatch-app](https://github.com/philtrimble/family-dispatch-app).
+
+Every statement in the privacy policy describes observable behaviour rather than
+pointing at code, which is deliberate: the policy should stand on its own for a
+reader who never opens a repository.
