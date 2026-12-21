@@ -1,7 +1,12 @@
-# Family Dispatch — support and privacy pages
+# Dayview Cam — support and privacy pages
 
-The public support page and privacy policy for **Family Dispatch**, a wall-mounted
+The public support page and privacy policy for **Dayview Cam**, a wall-mounted
 dashboard app for the Mac.
+
+The App Store listing, the repository names and these URLs do not all match, which
+is deliberate: the store name is `Dayview Cam`, while the repositories and URLs
+still read `family-dispatch`. Those are not user-visible, and the privacy-policy
+URL only has to resolve — renaming it would break links already given to App Review.
 
 - Support / FAQ: <https://philtrimble.github.io/family-dispatch/>
 - Privacy policy: <https://philtrimble.github.io/family-dispatch/privacy.html>
